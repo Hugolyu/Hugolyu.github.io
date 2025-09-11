@@ -6,7 +6,7 @@ layout: page
 
 <img src="https://hugolyu.github.io/honggang.jpg" class="floatpic" width="360" height="480">
 
-Here is **Honggang Lyu (Hugo, 吕洪港)**.
+Here is **Honggang Lyu ( 吕洪港)**.
 
 I am a Ph.D. Student (Year 2) majoring in **Psychiatry and Mental Health** at Renmin Hospital, Wuhan University, supervised by [**Dr. Zhongchun Liu**](https://www.researchgate.net/profile/Zhongchun-Liu-2). 
 
